@@ -3,19 +3,34 @@ import { getCollection } from "astro:content";
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
 const allProjects = await getCollection("projects");
+const academic = allProjects.filter(({ data }) => data.category === "academic");
+const personal = allProjects.filter(({ data }) => data.category === "personal");
+const groups = [
+    { heading: "Academic projects", projects: academic },
+    { heading: "Personal projects", projects: personal.filter(({ data }) => data.featured), featured: true },
+    { projects: personal.filter(({ data }) => !data.featured) },
+];
 const pageTitle = "Works";
 ---
 <Layout pageTitle={pageTitle}>
     <div class="gif">
-        <img width="300" height="259" alt="RaccoonLaptopGif" src="/laptop.webp"/>
+        <img width="300" height="259" alt="A raccoon typing on a laptop" src="/typing.webp"/>
     </div>
-    <h2>Projects</h2>
-    <ul role="list" class="link-card-grid">
-        {allProjects.map((card) => <Card 
-            url={`/projects/${card.id}/`} 
-            image={card.data.image.url} 
-            title={card.data.title} 
-            body={card.data.description}
-        />)}
-    </ul>
+    {groups.map(({ heading, projects, featured }) => (
+        <>
+            {heading && <h2>{heading}</h2>}
+            {projects.length > 0 && (
+                <ul role="list" class:list={["link-card-grid", { "featured-projects": featured }]}>
+                    {projects.map(({ id, data }) => (
+                        <Card
+                            url={`/projects/${id}/`}
+                            image={data.image.url}
+                            title={data.title}
+                            body={data.description}
+                        />
+                    ))}
+                </ul>
+            )}
+        </>
+    ))}
 </Layout>

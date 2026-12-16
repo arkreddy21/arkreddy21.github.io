@@ -5,6 +5,8 @@ import { z } from "astro/zod";
 const projectsCollection = defineCollection({
     loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/projects' }),
     schema: z.object({
+      category: z.enum(["academic", "personal"]).default("academic"),
+      featured: z.boolean().default(false),
       title: z.string(),
       description: z.string(),
       image: z.object({

@@ -1,12 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-const pageTitle = "Elsewhere | Rama Krishna";
+const pageTitle = "Side Quests | Rama Krishna";
 ---
 
 <Layout pageTitle={pageTitle}>
+    <div class="gif">
+        <img width="300" height="259" alt="A raccoon reading a book" src="/reading.webp" />
+    </div>
     <div class="personal-intro">
-        <h1>Elsewhere</h1>
+        <h1>Side Quests</h1>
         <p class="personal-intro__lede">
             The things I build, tinker with, and keep coming back to when I am not working on hardware.
         </p>
@@ -42,7 +45,7 @@ const pageTitle = "Elsewhere | Rama Krishna";
         <h2 id="hobbies-heading">Things I like doing</h2>
         <div class="interest-grid">
             <div class="interest-card">
-                <img src="/selfhosted.png" alt="A home lab setup" />
+                <img src="/self-hosting.webp" alt="Home server hosting photos, files and email" />
                 <h3>Self-hosting</h3>
                 <p>Keeping useful services close to home. Hosting Mailserver, Immich, Seafile and more.</p>
                 <p>Expanding my knowledge on docker, dns, and the whole networking and security stack.</p>
@@ -52,7 +55,11 @@ const pageTitle = "Elsewhere | Rama Krishna";
                 <h3>3D printing</h3>
                 <p>Designing practical parts, tuning the printer, and occasionally making a problem with more parts.</p>
             </div>
-            <!-- TODO: add tinkering linux and OSS. tiny contributions to linux opensource desktop software -->
+            <div class="interest-card interest-card--desktop">
+                <img src="/linux-desktop.webp" alt="My Linux desktop with Fastfetch and btop open against a misty forest wallpaper" />
+                <h3>Linux and open source</h3>
+                <p>I like tinkering with my Linux desktop. I’ve also made small contributions to a few of the open-source desktop apps I use.</p>
+            </div>
         </div>
     </section>
 
@@ -62,16 +69,25 @@ const pageTitle = "Elsewhere | Rama Krishna";
         </div>
         <ul>
             <li>
-                <div class="book-heading"><span>Computer Architecture: A Quantitative Approach</span><small>Hennessy, Patterson</small></div>
-                <p class="book-opinion">Teaches how processors and memory systems are designed, using measurements and performance data to justify each design choice.</p>
+                <img src="/computer-architecture.jpg" alt="" loading="lazy" />
+                <div>
+                    <div class="book-heading"><span>Computer Architecture: A Quantitative Approach</span><small>Hennessy, Patterson</small></div>
+                    <p class="book-opinion">Teaches how processors and memory systems are designed, using measurements and performance data to justify each design choice.</p>
+                </div>
             </li>
             <li>
-                <div class="book-heading"><span>Computer Networking: A Top Down Approach</span><small>Kurose, Ross</small></div>
-                <p class="book-opinion">Explains how the internet works by starting with applications like the web and email, then working down through transport, network, and link layers.</p>
+                <img src="/computer-networking.jpg" alt="" loading="lazy" />
+                <div>
+                    <div class="book-heading"><span>Computer Networking: A Top Down Approach</span><small>Kurose, Ross</small></div>
+                    <p class="book-opinion">Explains how the internet works by starting with applications like the web and email, then working down through transport, network, and link layers.</p>
+                </div>
             </li>
             <li>
-                <div class="book-heading"><span>Practical Electronics for Inventors</span><small>Scherz, Monk</small></div>
-                <p class="book-opinion">A hands-on reference that covers electronics theory, components, and circuits in an approachable way for hobbyists and makers.</p>
+                <img src="/practical-electronics.jpg" alt="" loading="lazy" />
+                <div>
+                    <div class="book-heading"><span>Practical Electronics for Inventors</span><small>Scherz, Monk</small></div>
+                    <p class="book-opinion">A hands-on reference that covers electronics theory, components, and circuits in an approachable way for hobbyists and makers.</p>
+                </div>
             </li>
         </ul>
         <p class="reading-list__note">Some of the books that helped me throughout my learning journey.</p>

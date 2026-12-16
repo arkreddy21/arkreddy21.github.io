@@ -2,7 +2,7 @@
 import BaseLayout from './Layout.astro';
 const { frontmatter } = Astro.props;
 
-const fixedKeys = new Set(['title', 'description', 'image', 'worksImage1', 'worksImage2']);
+const fixedKeys = new Set(['category', 'featured', 'title', 'description', 'image', 'worksImage1', 'worksImage2']);
 
 interface BadgeItem {
   label: string;
@@ -22,9 +22,9 @@ for (const [key, value] of Object.entries(frontmatter)) {
 ---
 <BaseLayout pageTitle={frontmatter.title}>
     <div class="gif">
-        <img width="300" height="259" alt="RaccoonLaptopGif" src="/laptop.webp"/>
+        <img width="300" height="259" alt="A raccoon typing on a laptop" src="/typing.webp"/>
     </div>
-    <h2>{frontmatter.title}</h2>
+    <h1 class="project-title">{frontmatter.title}</h1>
     <slot />
     {badges.length > 0 && (
       <ul class="badge__list">
@@ -45,3 +45,15 @@ for (const [key, value] of Object.entries(frontmatter)) {
     </div>
 </BaseLayout>
 
+
+<style>
+    .project-title {
+        font-family: var(--body);
+        font-size: clamp(2rem, 6vw, 2.45rem);
+        font-weight: 700;
+        line-height: 1.15;
+        text-align: left;
+        text-wrap: balance;
+        margin-top: 1.75rem;
+    }
+</style>
