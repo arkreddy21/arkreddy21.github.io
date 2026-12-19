@@ -504,15 +504,15 @@ footer {
 
 
 .git-icon {
-    content: url("/github-mark-white.svg");
+    content: url("../assets/github-mark-white.svg");
 }
 
 .mail-icon {
-    content: url("/mail-white.svg");
+    content: url("../assets/mail-white.svg");
 }
 
 .linked-in {
-    content: url("/linkedin-icon-white.svg");
+    content: url("../assets/linkedin-icon-white.svg");
 }
 
 /* 404 */
@@ -571,15 +571,15 @@ footer {
 }
 
 .light .git-icon {
-    content: url("/github-mark.svg");
+    content: url("../assets/github-mark.svg");
 }
 
 .light .mail-icon {
-    content: url("/mail.svg");
+    content: url("../assets/mail.svg");
 }
 
 .light .linked-in {
-    content: url("/linkedin-icon.svg");
+    content: url("../assets/linkedin-icon.svg");
 }
 
 .light .badge__link {

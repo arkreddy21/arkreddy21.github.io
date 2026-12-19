@@ -1,9 +1,12 @@
 ---
+import imgTyping from '../assets/typing.webp';
 import { getCollection } from "astro:content";
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
 const allProjects = await getCollection("projects");
-const academic = allProjects.filter(({ data }) => data.category === "academic");
+const academic = allProjects
+    .filter(({ data }) => data.category === "academic")
+    .sort((a, b) => (b.data.completion ?? "").localeCompare(a.data.completion ?? ""));
 const personal = allProjects.filter(({ data }) => data.category === "personal");
 const groups = [
     { heading: "Academic projects", projects: academic },
@@ -14,7 +17,7 @@ const pageTitle = "Works";
 ---
 <Layout pageTitle={pageTitle}>
     <div class="gif">
-        <img width="300" height="259" alt="A raccoon typing on a laptop" src="/typing.webp"/>
+        <img width="300" height="259" alt="A raccoon typing on a laptop" src={imgTyping.src}/>
     </div>
     {groups.map(({ heading, projects, featured }) => (
         <>
@@ -24,7 +27,7 @@ const pageTitle = "Works";
                     {projects.map(({ id, data }) => (
                         <Card
                             url={`/projects/${id}/`}
-                            image={data.image.url}
+                            image={data.image.url.src}
                             title={data.title}
                             body={data.description}
                         />

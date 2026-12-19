@@ -1,11 +1,12 @@
 ---
+import imgSpace from '../assets/space.webp';
 import Layout from '../layouts/Layout.astro';
 const pageTitle = "Rama Krishna's Portfolio";
 ---
 
 <Layout pageTitle={pageTitle}>
 	<div class='gif'>
-		<img width='300' height='259' alt='ManWorkingOnLaptop' src='/space.webp' />
+		<img width='300' height='259' alt='ManWorkingOnLaptop' src={imgSpace.src} />
 	</div>
 
 	<h1>Rama Krishna</h1>

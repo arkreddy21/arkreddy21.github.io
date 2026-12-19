@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Trebuchet MS, sans-serif" fill="#cdd6f4" font-size="26">
+<title>ESP32-C6 scheduler trace, first 25 milliseconds</title>
+<defs>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#36364f"/></pattern>
+<pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M-1 13L13 -1" stroke="#1e1e2e" stroke-width="4"/></pattern>
+</defs>
+<rect width="1000" height="560" fill="#1e1e2e"/>
+<rect width="1000" height="560" fill="url(#dots)"/>
+<text x="34" y="52" font-weight="bold" fill="#cba6f7">Task execution</text>
+<text x="955" y="52" text-anchor="end">0–25 ms</text>
+<path d="M33 72 Q500 69 965 73" fill="none" stroke="#77748c" stroke-width="2"/>
+<path d="M180 94V470" stroke="#5a5972" stroke-width="2" stroke-dasharray="5 6"/><text x="180" y="510" text-anchor="middle">0</text>
+<path d="M211 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M242 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M273 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M304 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M335 94V470" stroke="#5a5972" stroke-width="2" stroke-dasharray="5 6"/><text x="335" y="510" text-anchor="middle">5</text>
+<path d="M366 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M397 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M428 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M459 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M490 94V470" stroke="#5a5972" stroke-width="2" stroke-dasharray="5 6"/><text x="490" y="510" text-anchor="middle">10</text>
+<path d="M521 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M552 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M583 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M614 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M645 94V470" stroke="#5a5972" stroke-width="2" stroke-dasharray="5 6"/><text x="645" y="510" text-anchor="middle">15</text>
+<path d="M676 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M707 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M738 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M769 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M800 94V470" stroke="#5a5972" stroke-width="2" stroke-dasharray="5 6"/><text x="800" y="510" text-anchor="middle">20</text>
+<path d="M831 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M862 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M893 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M924 94V470" stroke="#313144" stroke-width="2" stroke-dasharray="5 6"/><path d="M955 94V470" stroke="#5a5972" stroke-width="2" stroke-dasharray="5 6"/><text x="955" y="510" text-anchor="middle">25</text>
+<text x="30" y="136" font-weight="bold" fill="#cba6f7">SEM</text><text x="114" y="135" font-size="22" fill="#abb1ce">p4</text>
+<path d="M180 127q379 2 775 0" fill="none" stroke="#585871" stroke-width="2"/>
+<text x="30" y="210" font-weight="bold" fill="#fab387">P1</text><text x="114" y="209" font-size="22" fill="#abb1ce">p3</text>
+<path d="M180 201q379 2 775 0" fill="none" stroke="#585871" stroke-width="2"/>
+<text x="30" y="284" font-weight="bold" fill="#94e2d5">P2</text><text x="114" y="283" font-size="22" fill="#abb1ce">p2</text>
+<path d="M180 275q379 2 775 0" fill="none" stroke="#585871" stroke-width="2"/>
+<text x="30" y="358" font-weight="bold" fill="#f5a9c6">LOG</text><text x="114" y="357" font-size="22" fill="#abb1ce">p1</text>
+<path d="M180 349q379 2 775 0" fill="none" stroke="#585871" stroke-width="2"/>
+<text x="30" y="432" font-weight="bold" fill="#a6adc8">idle</text><text x="114" y="431" font-size="22" fill="#abb1ce">p0</text>
+<path d="M180 423q379 2 775 0" fill="none" stroke="#585871" stroke-width="2"/>
+<rect x="180.00" y="109" width="1.20" height="36" rx="0.60" fill="#cba6f7"/>
+<rect x="180.24" y="183" width="62.24" height="36" rx="5.00" fill="#fab387"/>
+<rect x="180.24" y="183" width="62.24" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#fab387" stroke-width="4"/>
+<rect x="242.48" y="257" width="46.74" height="36" rx="5.00" fill="#94e2d5"/>
+<rect x="242.48" y="257" width="46.74" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#94e2d5" stroke-width="4"/>
+<rect x="289.34" y="109" width="9.49" height="36" rx="4.75" fill="#cba6f7"/>
+<rect x="298.95" y="257" width="191.29" height="36" rx="5.00" fill="#94e2d5"/>
+<rect x="298.95" y="257" width="191.29" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#94e2d5" stroke-width="4"/>
+<rect x="490.24" y="183" width="62.36" height="36" rx="5.00" fill="#fab387"/>
+<rect x="490.24" y="183" width="62.36" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#fab387" stroke-width="4"/>
+<rect x="552.60" y="257" width="1.20" height="36" rx="0.60" fill="#94e2d5"/>
+<rect x="552.96" y="331" width="1.20" height="36" rx="0.60" fill="#f5a9c6"/>
+<rect x="553.20" y="405" width="247.04" height="36" rx="5.00" fill="#a6adc8"/>
+<rect x="553.20" y="405" width="247.04" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#a6adc8" stroke-width="4"/>
+<rect x="800.36" y="183" width="62.24" height="36" rx="5.00" fill="#fab387"/>
+<rect x="800.36" y="183" width="62.24" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#fab387" stroke-width="4"/>
+<rect x="862.60" y="405" width="92.40" height="36" rx="5.00" fill="#a6adc8"/>
+<rect x="862.60" y="405" width="92.40" height="36" rx="5.00" fill="url(#hatch)" opacity=".55" stroke="#a6adc8" stroke-width="4"/>
+<g stroke="#cba6f7" fill="none" stroke-width="3" stroke-linecap="round"><path d="M363 116 Q330 104 302 121 m6 -12 l-6 12 14 2"/></g>
+<text x="377" y="126" fill="#cba6f7" font-style="italic">SEM preempts P2</text>
+<text x="30" y="510" font-size="22">Time (ms)</text>
+</svg>

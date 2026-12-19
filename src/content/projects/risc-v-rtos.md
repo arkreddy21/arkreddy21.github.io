@@ -6,12 +6,9 @@ description: I built a fixed-priority RTOS kernel from scratch and used executio
 platform: ESP32-C6
 stack: C++, RISC-V assembly
 image: &cover
-    url: /risc-v-rtos-0.webp
-    alt: 'A microcontroller board against a timer waveform'
+    url: ../../assets/risc-v-rtos-0.webp
+    alt: 'Timer ticks illustrated as a square wave alongside an ESP32-C6 board'
 worksImage1: *cover
-worksImage2:
-    url: /risc-v-rtos-1.webp
-    alt: 'Illustrative task timeline with a stopwatch and three scheduling tracks'
 ---
 
 - Designed and built a fixed-priority preemptive RTOS kernel from scratch in C++ and RISC-V assembly. It includes task control blocks (TCBs), static stacks with overflow guards, full-context switching in the trap handler, and timer-driven preemption with microsecond-level latency.

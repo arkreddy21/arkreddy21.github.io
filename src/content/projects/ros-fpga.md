@@ -1,14 +1,15 @@
 ---
 title: A Survey of ROS-FPGA Frameworks
+completion: "2027-05"
 description: My master’s thesis compares how ROS frameworks integrate FPGA acceleration and evaluates selected frameworks on robotics applications.
 type: Master’s thesis
 image: &cover
-    url: /ros-fpga-0.webp
+    url: ../../assets/ros-fpga-0.webp
     alt: 'A robotic arm linked to an FPGA development board'
 worksImage1: *cover
 worksImage2:
-    url: /ros-fpga-1.webp
-    alt: 'ROS nodes, signal routing, and FPGA logic shown as layers'
+    url: ../../assets/ros-fpga-1.webp
+    alt: 'Research papers, a comparison matrix, and an oscilloscope representing the evaluation workflow'
 ---
 
 - Conducting a systematic literature review of frameworks that integrate FPGA hardware acceleration into ROS, including ReconROS, ReconfROS, FPGA-ROS, and Forest.

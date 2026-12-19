@@ -1,14 +1,15 @@
 ---
 title: 'A Novel Three-Port Converter for Battery and Ultra Capacitor Based Electric Vehicles'
+completion: "2023-06"
 description: 'This research presents a novel DC-DC converter that integrates an ultracapacitor in EVs to supply and absorb peak currents'
 image:
-    url: '/fyp_impl.jpeg'
+    url: '../../assets/fyp_impl.jpeg'
     alt: 'GitHub wallpaper'
 worksImage1:
-    url: '/fyp_circuit.svg'
+    url: '../../assets/fyp_circuit.svg'
     alt: 'first image of your project.'
 worksImage2:
-    url: '/fyp_impl.jpeg'
+    url: '../../assets/fyp_impl.jpeg'
     alt: 'second image of your project.'
 platform: Electric Vehicles
 technology: DC-DC Converters, MATLAB, SIMULINK

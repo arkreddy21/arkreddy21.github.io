@@ -1,8 +1,9 @@
 ---
+import imgTyping from '../assets/typing.webp';
 import BaseLayout from './Layout.astro';
 const { frontmatter } = Astro.props;
 
-const fixedKeys = new Set(['category', 'featured', 'title', 'description', 'image', 'worksImage1', 'worksImage2']);
+const fixedKeys = new Set(['completion', 'category', 'featured', 'title', 'description', 'image', 'worksImage1', 'worksImage2']);
 
 interface BadgeItem {
   label: string;
@@ -22,7 +23,7 @@ for (const [key, value] of Object.entries(frontmatter)) {
 ---
 <BaseLayout pageTitle={frontmatter.title}>
     <div class="gif">
-        <img width="300" height="259" alt="A raccoon typing on a laptop" src="/typing.webp"/>
+        <img width="300" height="259" alt="A raccoon typing on a laptop" src={imgTyping.src}/>
     </div>
     <h1 class="project-title">{frontmatter.title}</h1>
     <slot />
@@ -40,8 +41,10 @@ for (const [key, value] of Object.entries(frontmatter)) {
       </ul>
     )}
     <div class="center">
-        <img class="pro-img" width="500" height="281" src={frontmatter.worksImage1.url} alt={frontmatter.worksImage1.alt} />
-        <img class="pro-img" width="500" height="281" src={frontmatter.worksImage2.url} alt={frontmatter.worksImage2.alt} />
+        <img class="pro-img" width="500" height="281" src={frontmatter.worksImage1.url.src} alt={frontmatter.worksImage1.alt} />
+        {frontmatter.worksImage2 && (
+            <img class="pro-img" width="500" height="281" src={frontmatter.worksImage2.url.src} alt={frontmatter.worksImage2.alt} />
+        )}
     </div>
 </BaseLayout>
 

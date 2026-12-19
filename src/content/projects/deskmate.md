@@ -6,15 +6,15 @@ description: I built a voice-controlled dashboard on the ESP32-S3-EYE. Its TinyM
 platform: ESP32-S3-EYE
 stack: C, ESP-IDF, FreeRTOS, ESP-SR, LVGL
 image: &cover
-    url: /deskmate-0.webp
-    alt: 'DeskMate displaying PC activity beside a keyboard and monitor'
+    url: ../../assets/deskmate-0.webp
+    alt: 'PC system metrics sent to the ESP32-S3-EYE dashboard over MQTT'
 worksImage1: *cover
 worksImage2:
-    url: /deskmate-1.webp
-    alt: 'A voice command recognized locally by DeskMate'
+    url: ../../assets/deskmate-1.webp
+    alt: 'MultiNet7 processes 16 kHz microphone audio to control display brightness'
 ---
 
-- Wrote the firmware in C with ESP-IDF and FreeRTOS, integrating the board’s LCD, buttons, motion sensor, and I²S microphone.
-- Built an on-device speech recognition pipeline with ESP-SR. WakeNet listened for “Hi ESP” in the 16 kHz audio stream, then a quantized MultiNet7 model recognized one of ten commands.
-- Connected a Rust daemon over MQTT with TLS to display Linux system metrics and Claude Code alerts.
-- Routed button presses, voice commands, and network updates through a FreeRTOS queue so a single task managed the LVGL dashboard.
+- Built an ESP32-S3 desk companion that shows live PC stats and Claude Code agent status on an LCD, and works as a Bluetooth LE remote for media and slides. Firmware is event-driven FreeRTOS with host-tested logic.
+- Deployed an offline TinyML voice interface (wake word plus command recognition) with push-to-talk and a hardware-level mute, reaching 98% command accuracy.
+- Designed a secure MQTT pipeline (TLS with a private CA, per-client ACLs) fed by a Rust PC daemon, with 495 ms median end-to-end latency.
+- Debugged memory and resource contention across Wi-Fi, TLS and neural-network inference, and documented design decisions as ADRs.
